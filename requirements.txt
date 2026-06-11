@@ -1,0 +1,20 @@
+transformers==5.0.0
+accelerate==1.4.0
+datasets==3.0.0
+evaluate==0.4.2
+rouge_score==0.1.2
+torch==2.12.0
+fastapi==0.111.0
+uvicorn==0.29.0
+PyYAML==6.0.1
+python-box==7.2.0
+ensure==1.0.4
+tqdm==4.66.4
+
+
+# --- CRITICAL MISSING DEPENDENCIES (Add These) ---
+nltk==3.9.4                  # Required by evaluate for ROUGE scores
+python-multipart==0.0.32     # Required by FastAPI for handling form/file inputs
+pyarrow==24.0.0              # Backend for the datasets library
+sentencepiece                # Required if using T5, BART, or LLaMA tokenizers
+protobuf                     # Companion package for sentencepiece
